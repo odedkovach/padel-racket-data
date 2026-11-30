@@ -1,6 +1,6 @@
 # StarVie padel rackets: published specifications
 
-19 rackets. The last column links to the recorded product page. Sources can differ by specification; each field's source URL and recorded wording are in rackets.json. The three ratings are calculated from those figures with the [printed formula](https://padeltrue.com/methodology). They are not court tests.
+21 rackets. The last column links to the recorded product page. Sources can differ by specification; each field's source URL and recorded wording are in rackets.json. The three ratings are calculated from those figures with the [printed formula](https://padeltrue.com/methodology). They are not court tests.
 
 | Racket | Year | Shape | Weight | Balance | Core | Price | Power | Control | Comfort | Product page |
 |---|---|---|---|---|---|---|---|---|---|---|
@@ -14,6 +14,7 @@
 | [StarVie Tritón Balance + 2027](https://padeltrue.com/rackets/starvie-triton-balance-plus-2027) | 2027 | Diamond | 350 to 366 g (12.3 to 12.9 oz) |  | Medium-hard, M-EVA BALANCE | €265.50 | 66 | 26 | 34 | [product page](https://www.starvie.com/products/triton-balance) |
 | [StarVie Tritón T-One by Tamara Icardo 2027](https://padeltrue.com/rackets/starvie-triton-t-one-2027) | 2027 | Diamond | 347 to 366 g (12.2 to 12.9 oz) | Medium | M-EVA BALANCE | €279 | 65 | 26 | 52 | [product page](https://www.starvie.com/products/pala-triton-t-one-by-tamara-icardo) |
 | [StarVie Astrum + 2026](https://padeltrue.com/rackets/starvie-astrum-plus-2026) | 2026 | Teardrop | 352 to 368 g (12.4 to 13.0 oz) | Medium | M-EVA BALANCE | €209.30 | 48 | 50 | 41 | [product page](https://www.starvie.com/products/astrum) |
+| [StarVie Astrum 24](https://padeltrue.com/rackets/starvie-astrum-24) | 2026 | Round | 356 to 365 g (12.6 to 12.9 oz) | Medium |  | €100 | 31 | 74 | 41 | [product page](https://www.starvie.com/products/astrum-2024) |
 | [StarVie Raptor + 2026](https://padeltrue.com/rackets/starvie-raptor-plus-2026) | 2026 | Teardrop | 360 to 376 g (12.7 to 13.3 oz) | Medium | M-EVA BALANCE | €220.50 | 51 | 50 | 39 | [product page](https://www.starvie.com/products/raptor) |
 | [StarVie Tritón Power + 2026](https://padeltrue.com/rackets/starvie-triton-power-plus-2026) | 2026 | Diamond | 350 to 366 g (12.3 to 12.9 oz) | High | H-EVA Power | €148 | 80 | 10 | 44 | [product page](https://www.starvie.com/products/triton-power-2026) |
 | [StarVie Drax Soft 2025](https://padeltrue.com/rackets/starvie-drax-soft-2025) | 2025 | Teardrop | 356 to 365 g (12.6 to 12.9 oz) | Medium | goma soft 30 | €110 | 49 | 50 | 51 | [product page](https://www.starvie.com/products/drax-2025) |
@@ -21,6 +22,7 @@
 | [StarVie Black Titan](https://padeltrue.com/rackets/starvie-black-titan) |  | Hybrid | 360 to 376 g (12.7 to 13.3 oz) | High | H-EVA POWER | €224 | 60 | 41 | 31 | [product page](https://www.starvie.com/products/black-titan) |
 | [StarVie Kyra](https://padeltrue.com/rackets/starvie-kyra) |  | Round | 340 to 360 g (12.0 to 12.7 oz) | Low | Soft, EVA (S-Eva Flex) | €99 | 13 | 90 | 88 | [product page](https://starvie.com/en/products/padel-racket-kyra) |
 | [StarVie Nyra](https://padeltrue.com/rackets/starvie-nyra) |  | Round | 340 to 355 g (12.0 to 12.5 oz) | Low | Soft, S-EVA FLEX | €105 | 12 | 90 | 88 | [product page](https://www.starvie.com/products/nyra) |
+| [StarVie Polaris](https://padeltrue.com/rackets/starvie-polaris) |  | Teardrop |  |  | Soft, S-Eva Flex | €84.90 | 50 | 50 | 76 | [product page](https://www.starvie.com/products/polaris) |
 | [StarVie Raptor+ Red](https://padeltrue.com/rackets/starvie-raptor-plus-red) |  | Teardrop | 350 to 370 g (12.3 to 13.1 oz) | Medium | Medium, EVA (M-Eva Balance) | €288 | 48 | 50 | 41 | [product page](https://starvie.com/en/products/padel-racket-raptor-plus-red) |
 | [StarVie Triton Power +](https://padeltrue.com/rackets/starvie-triton-power-plus) |  | Diamond | 350 to 366 g (12.3 to 12.9 oz) | High | Hard, EVA (H-Eva Power) | €265.50 | 80 | 10 | 28 | [product page](https://starvie.com/en/products/triton-power) |
 

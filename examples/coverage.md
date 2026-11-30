@@ -1,6 +1,6 @@
 # Specification coverage in this PadelTrue snapshot
 
-Export date: 2026-11-28. Model version: 1.0. Records: 399.
+Export date: 2026-11-30. Model version: 1.0. Records: 401.
 
 This measures the records collected by PadelTrue, not the whole market or the quality of a brand. A missing field here does not establish that a manufacturer never published it. Small and unequal brand samples are not a brand ranking.
 
@@ -25,7 +25,7 @@ Each cell shows records with the field / records for that brand. Numerical balan
 | Royal Padel | 14 | 10/14 | 0/14 | 12/14 | 3/14 |
 | Shooter | 1 | 1/1 | 0/1 | 1/1 | 0/1 |
 | Siux | 57 | 15/57 | 0/57 | 47/57 | 6/57 |
-| StarVie | 19 | 19/19 | 0/19 | 18/19 | 8/19 |
+| StarVie | 21 | 20/21 | 0/21 | 20/21 | 8/21 |
 | Tecnifibre | 2 | 2/2 | 0/2 | 2/2 | 1/2 |
 | Vairo | 2 | 2/2 | 0/2 | 2/2 | 1/2 |
 | Varlion | 6 | 6/6 | 0/6 | 6/6 | 1/6 |

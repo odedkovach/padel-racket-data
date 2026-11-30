@@ -2,10 +2,10 @@
  "name": "PadelTrue padel racket dataset",
  "license": "CC BY 4.0",
  "attribution": "PadelTrue, https://padeltrue.com",
- "built": "2026-11-28",
+ "built": "2026-11-30",
  "modelVersion": "1.0",
  "methodology": "https://padeltrue.com/methodology",
- "count": 399,
+ "count": 401,
  "rackets": [
   {
    "slug": "adidas-2026-world-cup-argentina",
@@ -29514,6 +29514,80 @@
    }
   },
   {
+   "slug": "starvie-astrum-24",
+   "name": "StarVie Astrum 24",
+   "brand": "StarVie",
+   "year": 2026,
+   "url": "https://padeltrue.com/rackets/starvie-astrum-24",
+   "productUrl": "https://www.starvie.com/products/astrum-2024",
+   "level": "Alto Nivel",
+   "player": null,
+   "ratings": {
+    "power": 31,
+    "control": 74,
+    "handling": 54,
+    "forgiveness": 60,
+    "comfort": 41,
+    "value": 36
+   },
+   "inputsPublished": 4,
+   "inputsMissing": [
+    "core"
+   ],
+   "profile": [
+    "control"
+   ],
+   "specs": {
+    "shape": {
+     "display": "Round",
+     "value": "round",
+     "verbatim": "en forma redonda",
+     "source": "https://www.starvie.com/products/astrum-2024",
+     "sourceType": "manufacturer"
+    },
+    "weight": {
+     "display": "356 to 365 g (12.6 to 12.9 oz)",
+     "min": 356,
+     "max": 365,
+     "verbatim": "356-365",
+     "source": "https://www.starvie.com/products/astrum-2024",
+     "sourceType": "manufacturer"
+    },
+    "balance": {
+     "display": "Medium",
+     "value": "medium",
+     "mm": null,
+     "cm": null,
+     "verbatim": "Medio",
+     "source": "https://www.starvie.com/products/astrum-2024",
+     "sourceType": "manufacturer"
+    },
+    "surface": {
+     "display": "carbono",
+     "material": "carbono",
+     "verbatim": "doble capa de carbono en el plano",
+     "source": "https://www.starvie.com/products/astrum-2024",
+     "sourceType": "manufacturer"
+    },
+    "thicknessMm": {
+     "display": "38 mm (1.5 in)",
+     "value": 38,
+     "verbatim": "38mm",
+     "source": "https://www.starvie.com/products/astrum-2024",
+     "sourceType": "manufacturer"
+    },
+    "price": {
+     "display": "€100",
+     "value": 100,
+     "currency": "EUR",
+     "checkedOn": "2026-11-30",
+     "verbatim": "100 EUR (schema.org offer)",
+     "source": "https://www.starvie.com/products/astrum-2024",
+     "sourceType": "manufacturer"
+    }
+   }
+  },
+  {
    "slug": "starvie-astrum-plus-black-2027",
    "name": "StarVie Astrum+ Black 2027",
    "brand": "StarVie",
@@ -30357,6 +30431,67 @@
      "checkedOn": "2026-10-28",
      "verbatim": "229.5 EUR (schema.org offer)",
      "source": "https://www.starvie.com/products/pala-phantom",
+     "sourceType": "manufacturer"
+    }
+   }
+  },
+  {
+   "slug": "starvie-polaris",
+   "name": "StarVie Polaris",
+   "brand": "StarVie",
+   "year": null,
+   "url": "https://padeltrue.com/rackets/starvie-polaris",
+   "productUrl": "https://www.starvie.com/products/polaris",
+   "level": "jugadores que se inician en el pádel",
+   "player": null,
+   "ratings": {
+    "power": 50,
+    "control": 50,
+    "handling": 50,
+    "forgiveness": 72,
+    "comfort": 76,
+    "value": 46
+   },
+   "inputsPublished": 3,
+   "inputsMissing": [
+    "balance",
+    "weight"
+   ],
+   "profile": [
+    "all-round",
+    "forgiving",
+    "arm-friendly"
+   ],
+   "specs": {
+    "shape": {
+     "display": "Teardrop",
+     "value": "teardrop",
+     "verbatim": "Pala con forma lágrima",
+     "source": "https://www.starvie.com/products/polaris",
+     "sourceType": "manufacturer"
+    },
+    "core": {
+     "display": "Soft, S-Eva Flex",
+     "value": "soft",
+     "material": "S-Eva Flex",
+     "verbatim": "goma S-Eva Flex , de densidad blanda",
+     "source": "https://www.starvie.com/products/polaris",
+     "sourceType": "manufacturer"
+    },
+    "surface": {
+     "display": "fibra X-Glass Tech",
+     "material": "fibra X-Glass Tech",
+     "verbatim": "Su superficie en fibra X-Glass Tech",
+     "source": "https://www.starvie.com/products/polaris",
+     "sourceType": "manufacturer"
+    },
+    "price": {
+     "display": "€84.90",
+     "value": 84.9,
+     "currency": "EUR",
+     "checkedOn": "2026-11-30",
+     "verbatim": "84.9 EUR (schema.org offer)",
+     "source": "https://www.starvie.com/products/polaris",
      "sourceType": "manufacturer"
     }
    }
