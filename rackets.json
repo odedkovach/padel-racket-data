@@ -1402,7 +1402,7 @@
   },
   {
    "slug": "adidas-arrow-hit-carbon-ctrl-2027",
-   "name": "adidas Arrow Hit Carbon Ctrl 2027",
+   "name": "Adidas Arrow Hit Carbon Ctrl 2027",
    "brand": "Adidas",
    "year": 2027,
    "url": "https://padeltrue.com/rackets/adidas-arrow-hit-carbon-ctrl-2027",
@@ -2120,13 +2120,13 @@
     "power": 24,
     "control": 74,
     "handling": 70,
-    "forgiveness": 76,
-    "comfort": 66,
-    "value": 53
+    "forgiveness": 90,
+    "comfort": 82,
+    "value": 61
    },
    "inputsPublished": 4,
    "inputsMissing": [
-    "core"
+    "balance"
    ],
    "profile": [
     "control",
@@ -2138,7 +2138,7 @@
     "shape": {
      "display": "Round",
      "value": "round",
-     "verbatim": "round shape",
+     "verbatim": "Combines round shape",
      "source": "https://allforpadel.com/en/padel-rackets/7888-padel-racket-adidas-cross-it-junior-2027-8435739409978.html",
      "sourceType": "retailer"
     },
@@ -2150,26 +2150,17 @@
      "source": "https://allforpadel.com/en/padel-rackets/7888-padel-racket-adidas-cross-it-junior-2027-8435739409978.html",
      "sourceType": "retailer"
     },
-    "balance": {
-     "display": "Medium",
-     "value": "medium",
-     "mm": null,
-     "cm": null,
-     "verbatim": "Even",
-     "source": "https://allforpadel.com/en/padel-rackets/7888-padel-racket-adidas-cross-it-junior-2027-8435739409978.html",
-     "sourceType": "retailer"
-    },
     "core": {
-     "display": "EVA",
-     "value": null,
-     "material": "EVA",
+     "display": "Soft, Eva Soft Performance",
+     "value": "soft",
+     "material": "Eva Soft Performance",
      "verbatim": "Eva Soft Performance",
      "source": "https://allforpadel.com/en/padel-rackets/7888-padel-racket-adidas-cross-it-junior-2027-8435739409978.html",
      "sourceType": "retailer"
     },
     "surface": {
-     "display": "fiberglass",
-     "material": "fiberglass",
+     "display": "Fiberglass",
+     "material": "Fiberglass",
      "verbatim": "Fiberglass",
      "source": "https://allforpadel.com/en/padel-rackets/7888-padel-racket-adidas-cross-it-junior-2027-8435739409978.html",
      "sourceType": "retailer"
@@ -3701,7 +3692,7 @@
     "shape": {
      "display": "Diamond",
      "value": "diamond",
-     "verbatim": "Shape: Diamond",
+     "verbatim": "diamond shape",
      "source": "https://allforpadel.com/en/padel-rackets/7862-padel-racket-adidas-metalbone-2027-ale-galan-8435739410059.html",
      "sourceType": "retailer"
     },
@@ -3709,7 +3700,7 @@
      "display": "345 to 360 g (12.2 to 12.7 oz)",
      "min": 345,
      "max": 360,
-     "verbatim": "Weight: 345-360 +(0-11,2) Gr",
+     "verbatim": "345-360 +(0-11,2) Gr",
      "source": "https://allforpadel.com/en/padel-rackets/7862-padel-racket-adidas-metalbone-2027-ale-galan-8435739410059.html",
      "sourceType": "retailer"
     },
@@ -3718,7 +3709,7 @@
      "value": "high",
      "mm": null,
      "cm": null,
-     "verbatim": "Balance: Head Heavy",
+     "verbatim": "Head Heavy",
      "source": "https://allforpadel.com/en/padel-rackets/7862-padel-racket-adidas-metalbone-2027-ale-galan-8435739410059.html",
      "sourceType": "retailer"
     },
@@ -3726,21 +3717,21 @@
      "display": "Soft, Eva Soft Performance",
      "value": "soft",
      "material": "Eva Soft Performance",
-     "verbatim": "Rubber: Eva Soft Performance",
+     "verbatim": "Eva Soft Performance",
      "source": "https://allforpadel.com/en/padel-rackets/7862-padel-racket-adidas-metalbone-2027-ale-galan-8435739410059.html",
      "sourceType": "retailer"
     },
     "surface": {
      "display": "Carbon Aluminized 16K",
      "material": "Carbon Aluminized 16K",
-     "verbatim": "Face: Carbon Aluminized 16K",
+     "verbatim": "Carbon Aluminized 16K",
      "source": "https://allforpadel.com/en/padel-rackets/7862-padel-racket-adidas-metalbone-2027-ale-galan-8435739410059.html",
      "sourceType": "retailer"
     },
     "thicknessMm": {
      "display": "38 mm (1.5 in)",
      "value": 38,
-     "verbatim": "Thickness: 38 Mm",
+     "verbatim": "38 Mm",
      "source": "https://allforpadel.com/en/padel-rackets/7862-padel-racket-adidas-metalbone-2027-ale-galan-8435739410059.html",
      "sourceType": "retailer"
     },
