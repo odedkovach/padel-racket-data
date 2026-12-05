@@ -2,10 +2,10 @@
  "name": "PadelTrue padel racket dataset",
  "license": "CC BY 4.0",
  "attribution": "PadelTrue, https://padeltrue.com",
- "built": "2026-12-04",
+ "built": "2026-12-05",
  "modelVersion": "1.0",
  "methodology": "https://padeltrue.com/methodology",
- "count": 416,
+ "count": 419,
  "rackets": [
   {
    "slug": "adidas-2026-world-cup-argentina",
@@ -1470,6 +1470,81 @@
    }
   },
   {
+   "slug": "adidas-arrow-hit-carbon-light-2027",
+   "name": "Adidas Arrow Hit Carbon Light 2027",
+   "brand": "Adidas",
+   "year": 2027,
+   "url": "https://padeltrue.com/rackets/adidas-arrow-hit-carbon-light-2027",
+   "productUrl": "https://allforpadel.com/en/padel-rackets/7869-padel-racket-adidas-arrow-hit-carbon-light-2027-8435739409954.html",
+   "level": "PRO",
+   "player": null,
+   "ratings": {
+    "power": 78,
+    "control": 10,
+    "handling": 40,
+    "forgiveness": 46,
+    "comfort": 61,
+    "value": 14
+   },
+   "inputsPublished": 4,
+   "inputsMissing": [
+    "face"
+   ],
+   "profile": [
+    "power"
+   ],
+   "specs": {
+    "shape": {
+     "display": "Diamond",
+     "value": "diamond",
+     "verbatim": "diamond shape",
+     "source": "https://allforpadel.com/en/padel-rackets/7869-padel-racket-adidas-arrow-hit-carbon-light-2027-8435739409954.html",
+     "sourceType": "retailer"
+    },
+    "weight": {
+     "display": "345 to 360 g (12.2 to 12.7 oz)",
+     "min": 345,
+     "max": 360,
+     "verbatim": "345-360 Gr (Light Weight)",
+     "source": "https://allforpadel.com/en/padel-rackets/7869-padel-racket-adidas-arrow-hit-carbon-light-2027-8435739409954.html",
+     "sourceType": "retailer"
+    },
+    "balance": {
+     "display": "High",
+     "value": "high",
+     "mm": null,
+     "cm": null,
+     "verbatim": "Head Heavy",
+     "source": "https://allforpadel.com/en/padel-rackets/7869-padel-racket-adidas-arrow-hit-carbon-light-2027-8435739409954.html",
+     "sourceType": "retailer"
+    },
+    "core": {
+     "display": "Soft, Eva Soft Performance",
+     "value": "soft",
+     "material": "Eva Soft Performance",
+     "verbatim": "Eva Soft Performance",
+     "source": "https://allforpadel.com/en/padel-rackets/7869-padel-racket-adidas-arrow-hit-carbon-light-2027-8435739409954.html",
+     "sourceType": "retailer"
+    },
+    "thicknessMm": {
+     "display": "38 mm (1.5 in)",
+     "value": 38,
+     "verbatim": "38 Mm",
+     "source": "https://allforpadel.com/en/padel-rackets/7869-padel-racket-adidas-arrow-hit-carbon-light-2027-8435739409954.html",
+     "sourceType": "retailer"
+    },
+    "price": {
+     "display": "€270",
+     "value": 270,
+     "currency": "EUR",
+     "checkedOn": "2026-12-05",
+     "verbatim": "270 EUR (product meta tag)",
+     "source": "https://allforpadel.com/en/padel-rackets/7869-padel-racket-adidas-arrow-hit-carbon-light-2027-8435739409954.html",
+     "sourceType": "retailer"
+    }
+   }
+  },
+  {
    "slug": "adidas-arrow-hit-light-ari-sanchez-2027",
    "name": "adidas Arrow Hit Light Ari Sánchez 2027",
    "brand": "Adidas",
@@ -2265,6 +2340,86 @@
      "checkedOn": "2026-12-03",
      "verbatim": "165 EUR (product meta tag)",
      "source": "https://allforpadel.com/en/padel-rackets/7528-padel-racket-adidas-cross-it-light-2026-martita-ortega-8435739405956.html",
+     "sourceType": "retailer"
+    }
+   }
+  },
+  {
+   "slug": "adidas-cross-it-light-2027",
+   "name": "adidas Cross IT Light 2027",
+   "brand": "Adidas",
+   "year": 2027,
+   "url": "https://padeltrue.com/rackets/adidas-cross-it-light-2027",
+   "productUrl": "https://allforpadel.com/en/padel-rackets/7873-padel-racket-adidas-cross-it-light-2027-martita-ortega-8435739409794.html",
+   "level": "PRO",
+   "player": "Martita Ortega",
+   "ratings": {
+    "power": 28,
+    "control": 74,
+    "handling": 60,
+    "forgiveness": 60,
+    "comfort": 43,
+    "value": 12
+   },
+   "inputsPublished": 4,
+   "inputsMissing": [
+    "balance"
+   ],
+   "profile": [
+    "control"
+   ],
+   "specs": {
+    "shape": {
+     "display": "Round",
+     "value": "round",
+     "verbatim": "Round",
+     "source": "https://allforpadel.com/en/padel-rackets/7873-padel-racket-adidas-cross-it-light-2027-martita-ortega-8435739409794.html",
+     "sourceType": "retailer"
+    },
+    "weight": {
+     "display": "345 to 360 g (12.2 to 12.7 oz)",
+     "min": 345,
+     "max": 360,
+     "verbatim": "345-360 Gr (Light Weight)",
+     "source": "https://allforpadel.com/en/padel-rackets/7873-padel-racket-adidas-cross-it-light-2027-martita-ortega-8435739409794.html",
+     "sourceType": "retailer"
+    },
+    "core": {
+     "display": "Medium, EVA Soft Energy",
+     "value": "medium",
+     "material": "EVA Soft Energy",
+     "verbatim": "Eva Soft Energy",
+     "source": "https://allforpadel.com/en/padel-rackets/7873-padel-racket-adidas-cross-it-light-2027-martita-ortega-8435739409794.html",
+     "sourceType": "retailer"
+    },
+    "surface": {
+     "display": "Aluminized carbon 24K",
+     "material": "Aluminized carbon 24K",
+     "verbatim": "Carbon Aluminized 24K",
+     "source": "https://allforpadel.com/en/padel-rackets/7873-padel-racket-adidas-cross-it-light-2027-martita-ortega-8435739409794.html",
+     "sourceType": "retailer"
+    },
+    "frame": {
+     "display": "Carbon fiber",
+     "material": "Carbon fiber",
+     "verbatim": "Carbon Fiber",
+     "source": "https://allforpadel.com/en/padel-rackets/7873-padel-racket-adidas-cross-it-light-2027-martita-ortega-8435739409794.html",
+     "sourceType": "retailer"
+    },
+    "thicknessMm": {
+     "display": "38 mm (1.5 in)",
+     "value": 38,
+     "verbatim": "38 Mm",
+     "source": "https://allforpadel.com/en/padel-rackets/7873-padel-racket-adidas-cross-it-light-2027-martita-ortega-8435739409794.html",
+     "sourceType": "retailer"
+    },
+    "price": {
+     "display": "€300",
+     "value": 300,
+     "currency": "EUR",
+     "checkedOn": "2026-12-05",
+     "verbatim": "300 EUR (product meta tag)",
+     "source": "https://allforpadel.com/en/padel-rackets/7873-padel-racket-adidas-cross-it-light-2027-martita-ortega-8435739409794.html",
      "sourceType": "retailer"
     }
    }
@@ -3836,6 +3991,93 @@
      "checkedOn": "2026-11-25",
      "verbatim": "143 EUR (product meta tag)",
      "source": "https://allforpadel.com/en/padel-rackets/7775-padel-racket-adidas-metalbone-carbon-2026-8435739405833.html",
+     "sourceType": "retailer"
+    }
+   }
+  },
+  {
+   "slug": "adidas-metalbone-carbon-2027",
+   "name": "adidas Metalbone Carbon 2027",
+   "brand": "Adidas",
+   "year": 2027,
+   "url": "https://padeltrue.com/rackets/adidas-metalbone-carbon-2027",
+   "productUrl": "https://allforpadel.com/en/padel-rackets/7864-padel-racket-adidas-metalbone-carbon-2027-8435739410080.html",
+   "level": "PRO",
+   "player": null,
+   "ratings": {
+    "power": 83,
+    "control": 10,
+    "handling": 28,
+    "forgiveness": 38,
+    "comfort": 47,
+    "value": 13
+   },
+   "inputsPublished": 5,
+   "inputsMissing": [],
+   "profile": [
+    "power"
+   ],
+   "specs": {
+    "shape": {
+     "display": "Diamond",
+     "value": "diamond",
+     "verbatim": "Shape: Diamond",
+     "source": "https://allforpadel.com/en/padel-rackets/7864-padel-racket-adidas-metalbone-carbon-2027-8435739410080.html",
+     "sourceType": "retailer"
+    },
+    "weight": {
+     "display": "360 to 375 g (12.7 to 13.2 oz)",
+     "min": 360,
+     "max": 375,
+     "verbatim": "Weight: 360-375 Gr",
+     "source": "https://allforpadel.com/en/padel-rackets/7864-padel-racket-adidas-metalbone-carbon-2027-8435739410080.html",
+     "sourceType": "retailer"
+    },
+    "balance": {
+     "display": "High",
+     "value": "high",
+     "mm": null,
+     "cm": null,
+     "verbatim": "Balance: Head Heavy",
+     "source": "https://allforpadel.com/en/padel-rackets/7864-padel-racket-adidas-metalbone-carbon-2027-8435739410080.html",
+     "sourceType": "retailer"
+    },
+    "core": {
+     "display": "Soft, Eva Soft Performance",
+     "value": "soft",
+     "material": "Eva Soft Performance",
+     "verbatim": "Rubber: Eva Soft Performance",
+     "source": "https://allforpadel.com/en/padel-rackets/7864-padel-racket-adidas-metalbone-carbon-2027-8435739410080.html",
+     "sourceType": "retailer"
+    },
+    "surface": {
+     "display": "Carbon 6K",
+     "material": "Carbon 6K",
+     "verbatim": "Face: Carbon 6K",
+     "source": "https://allforpadel.com/en/padel-rackets/7864-padel-racket-adidas-metalbone-carbon-2027-8435739410080.html",
+     "sourceType": "retailer"
+    },
+    "frame": {
+     "display": "carbon",
+     "material": "carbon",
+     "verbatim": "The carbon tubular structure",
+     "source": "https://allforpadel.com/en/padel-rackets/7864-padel-racket-adidas-metalbone-carbon-2027-8435739410080.html",
+     "sourceType": "retailer"
+    },
+    "thicknessMm": {
+     "display": "38 mm (1.5 in)",
+     "value": 38,
+     "verbatim": "Thickness: 38 Mm",
+     "source": "https://allforpadel.com/en/padel-rackets/7864-padel-racket-adidas-metalbone-carbon-2027-8435739410080.html",
+     "sourceType": "retailer"
+    },
+    "price": {
+     "display": "€260",
+     "value": 260,
+     "currency": "EUR",
+     "checkedOn": "2026-12-05",
+     "verbatim": "260 EUR (product meta tag)",
+     "source": "https://allforpadel.com/en/padel-rackets/7864-padel-racket-adidas-metalbone-carbon-2027-8435739410080.html",
      "sourceType": "retailer"
     }
    }
