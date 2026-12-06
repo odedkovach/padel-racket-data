@@ -2,10 +2,10 @@
  "name": "PadelTrue padel racket dataset",
  "license": "CC BY 4.0",
  "attribution": "PadelTrue, https://padeltrue.com",
- "built": "2026-12-05",
+ "built": "2026-12-06",
  "modelVersion": "1.0",
  "methodology": "https://padeltrue.com/methodology",
- "count": 419,
+ "count": 423,
  "rackets": [
   {
    "slug": "adidas-2026-world-cup-argentina",
@@ -1545,6 +1545,80 @@
    }
   },
   {
+   "slug": "adidas-arrow-hit-ctrl-2027",
+   "name": "adidas Arrow Hit Ctrl 2027",
+   "brand": "Adidas",
+   "year": 2027,
+   "url": "https://padeltrue.com/rackets/adidas-arrow-hit-ctrl-2027",
+   "productUrl": "https://allforpadel.com/en/padel-rackets/7875-padel-racket-adidas-arrow-hit-ctrl-2027-8435739409909.html",
+   "level": "PRO",
+   "player": null,
+   "ratings": {
+    "power": 33,
+    "control": 74,
+    "handling": 48,
+    "forgiveness": 74,
+    "comfort": 55,
+    "value": 10
+   },
+   "inputsPublished": 4,
+   "inputsMissing": [
+    "balance"
+   ],
+   "profile": [
+    "control",
+    "forgiving"
+   ],
+   "specs": {
+    "shape": {
+     "display": "Round",
+     "value": "round",
+     "verbatim": "round shape",
+     "source": "https://allforpadel.com/en/padel-rackets/7875-padel-racket-adidas-arrow-hit-ctrl-2027-8435739409909.html",
+     "sourceType": "retailer"
+    },
+    "weight": {
+     "display": "360 to 375 g (12.7 to 13.2 oz)",
+     "min": 360,
+     "max": 375,
+     "verbatim": "360-375 Gr",
+     "source": "https://allforpadel.com/en/padel-rackets/7875-padel-racket-adidas-arrow-hit-ctrl-2027-8435739409909.html",
+     "sourceType": "retailer"
+    },
+    "core": {
+     "display": "Soft, EVA Soft Performance",
+     "value": "soft",
+     "material": "EVA Soft Performance",
+     "verbatim": "Eva Soft Performance",
+     "source": "https://allforpadel.com/en/padel-rackets/7875-padel-racket-adidas-arrow-hit-ctrl-2027-8435739409909.html",
+     "sourceType": "retailer"
+    },
+    "surface": {
+     "display": "carbon",
+     "material": "carbon",
+     "verbatim": "carbon face",
+     "source": "https://allforpadel.com/en/padel-rackets/7875-padel-racket-adidas-arrow-hit-ctrl-2027-8435739409909.html",
+     "sourceType": "retailer"
+    },
+    "thicknessMm": {
+     "display": "38 mm (1.5 in)",
+     "value": 38,
+     "verbatim": "38 Mm",
+     "source": "https://allforpadel.com/en/padel-rackets/7875-padel-racket-adidas-arrow-hit-ctrl-2027-8435739409909.html",
+     "sourceType": "retailer"
+    },
+    "price": {
+     "display": "€400",
+     "value": 400,
+     "currency": "EUR",
+     "checkedOn": "2026-12-06",
+     "verbatim": "400 EUR (product meta tag)",
+     "source": "https://allforpadel.com/en/padel-rackets/7875-padel-racket-adidas-arrow-hit-ctrl-2027-8435739409909.html",
+     "sourceType": "retailer"
+    }
+   }
+  },
+  {
    "slug": "adidas-arrow-hit-light-ari-sanchez-2027",
    "name": "adidas Arrow Hit Light Ari Sánchez 2027",
    "brand": "Adidas",
@@ -2661,6 +2735,81 @@
      "checkedOn": "2026-12-03",
      "verbatim": "252 EUR (product meta tag)",
      "source": "https://allforpadel.com/en/padel-rackets/7766-adidas-cross-it-pro-edt-2026-racket-marta-ortega-8435739409510.html",
+     "sourceType": "retailer"
+    }
+   }
+  },
+  {
+   "slug": "adidas-cross-it-team-ctrl-2027",
+   "name": "adidas Cross IT Team Ctrl 2027",
+   "brand": "Adidas",
+   "year": 2027,
+   "url": "https://padeltrue.com/rackets/adidas-cross-it-team-ctrl-2027",
+   "productUrl": "https://allforpadel.com/en/padel-rackets/7885-padel-racket-adidas-cross-it-team-ctrl-2027-8435739409855.html",
+   "level": null,
+   "player": null,
+   "ratings": {
+    "power": 33,
+    "control": 74,
+    "handling": 48,
+    "forgiveness": 90,
+    "comfort": 75,
+    "value": 29
+   },
+   "inputsPublished": 4,
+   "inputsMissing": [
+    "balance"
+   ],
+   "profile": [
+    "control",
+    "forgiving",
+    "arm-friendly"
+   ],
+   "specs": {
+    "shape": {
+     "display": "Round",
+     "value": "round",
+     "verbatim": "round shape",
+     "source": "https://allforpadel.com/en/padel-rackets/7885-padel-racket-adidas-cross-it-team-ctrl-2027-8435739409855.html",
+     "sourceType": "retailer"
+    },
+    "weight": {
+     "display": "360 to 375 g (12.7 to 13.2 oz)",
+     "min": 360,
+     "max": 375,
+     "verbatim": "360-375 Gr",
+     "source": "https://allforpadel.com/en/padel-rackets/7885-padel-racket-adidas-cross-it-team-ctrl-2027-8435739409855.html",
+     "sourceType": "retailer"
+    },
+    "core": {
+     "display": "Soft, Eva Soft Performance",
+     "value": "soft",
+     "material": "Eva Soft Performance",
+     "verbatim": "Eva Soft Performance",
+     "source": "https://allforpadel.com/en/padel-rackets/7885-padel-racket-adidas-cross-it-team-ctrl-2027-8435739409855.html",
+     "sourceType": "retailer"
+    },
+    "surface": {
+     "display": "Fiberglass",
+     "material": "Fiberglass",
+     "verbatim": "Fiberglass",
+     "source": "https://allforpadel.com/en/padel-rackets/7885-padel-racket-adidas-cross-it-team-ctrl-2027-8435739409855.html",
+     "sourceType": "retailer"
+    },
+    "thicknessMm": {
+     "display": "38 mm (1.5 in)",
+     "value": 38,
+     "verbatim": "38 Mm",
+     "source": "https://allforpadel.com/en/padel-rackets/7885-padel-racket-adidas-cross-it-team-ctrl-2027-8435739409855.html",
+     "sourceType": "retailer"
+    },
+    "price": {
+     "display": "€150",
+     "value": 150,
+     "currency": "EUR",
+     "checkedOn": "2026-12-06",
+     "verbatim": "150 EUR (product meta tag)",
+     "source": "https://allforpadel.com/en/padel-rackets/7885-padel-racket-adidas-cross-it-team-ctrl-2027-8435739409855.html",
      "sourceType": "retailer"
     }
    }
@@ -4324,6 +4473,73 @@
    }
   },
   {
+   "slug": "adidas-metalbone-carbon-ctrl-2027",
+   "name": "Adidas Metalbone Carbon Ctrl 2027",
+   "brand": "Adidas",
+   "year": 2027,
+   "url": "https://padeltrue.com/rackets/adidas-metalbone-carbon-ctrl-2027",
+   "productUrl": "https://allforpadel.com/en/padel-rackets/7872-padel-racket-adidas-metalbone-carbon-ctrl-2027-8435739410097.html",
+   "level": "PRO",
+   "player": null,
+   "ratings": {
+    "power": 32,
+    "control": 74,
+    "handling": 50,
+    "forgiveness": 74,
+    "comfort": 56,
+    "value": 15
+   },
+   "inputsPublished": 3,
+   "inputsMissing": [
+    "balance",
+    "weight"
+   ],
+   "profile": [
+    "control",
+    "forgiving"
+   ],
+   "specs": {
+    "shape": {
+     "display": "Round",
+     "value": "round",
+     "verbatim": "Round",
+     "source": "https://allforpadel.com/en/padel-rackets/7872-padel-racket-adidas-metalbone-carbon-ctrl-2027-8435739410097.html",
+     "sourceType": "retailer"
+    },
+    "core": {
+     "display": "Soft, Eva Soft Performance",
+     "value": "soft",
+     "material": "Eva Soft Performance",
+     "verbatim": "Eva Soft Performance",
+     "source": "https://allforpadel.com/en/padel-rackets/7872-padel-racket-adidas-metalbone-carbon-ctrl-2027-8435739410097.html",
+     "sourceType": "retailer"
+    },
+    "surface": {
+     "display": "Carbon 6K",
+     "material": "Carbon 6K",
+     "verbatim": "Carbon 6K",
+     "source": "https://allforpadel.com/en/padel-rackets/7872-padel-racket-adidas-metalbone-carbon-ctrl-2027-8435739410097.html",
+     "sourceType": "retailer"
+    },
+    "frame": {
+     "display": "carbon",
+     "material": "carbon",
+     "verbatim": "The carbon tubular structure",
+     "source": "https://allforpadel.com/en/padel-rackets/7872-padel-racket-adidas-metalbone-carbon-ctrl-2027-8435739410097.html",
+     "sourceType": "retailer"
+    },
+    "price": {
+     "display": "€260",
+     "value": 260,
+     "currency": "EUR",
+     "checkedOn": "2026-12-06",
+     "verbatim": "260 EUR (product meta tag)",
+     "source": "https://allforpadel.com/en/padel-rackets/7872-padel-racket-adidas-metalbone-carbon-ctrl-2027-8435739410097.html",
+     "sourceType": "retailer"
+    }
+   }
+  },
+  {
    "slug": "adidas-metalbone-ctrl-2026",
    "name": "Adidas Metalbone Ctrl 2026",
    "brand": "Adidas",
@@ -4399,6 +4615,73 @@
      "checkedOn": "2026-12-03",
      "verbatim": "214.5 EUR (product meta tag)",
      "source": "https://allforpadel.com/en/padel-rackets/7525-padel-racket-adidas-metalbone-ctrl-2026-8435739405819.html",
+     "sourceType": "retailer"
+    }
+   }
+  },
+  {
+   "slug": "adidas-metalbone-ctrl-2027",
+   "name": "Adidas Metalbone Ctrl 2027",
+   "brand": "Adidas",
+   "year": 2027,
+   "url": "https://padeltrue.com/rackets/adidas-metalbone-ctrl-2027",
+   "productUrl": "https://allforpadel.com/en/padel-rackets/7871-padel-racket-adidas-metalbone-ctrl-2027-8435739410073.html",
+   "level": "PRO",
+   "player": null,
+   "ratings": {
+    "power": 32,
+    "control": 74,
+    "handling": 50,
+    "forgiveness": 74,
+    "comfort": 56,
+    "value": 10
+   },
+   "inputsPublished": 3,
+   "inputsMissing": [
+    "balance",
+    "weight"
+   ],
+   "profile": [
+    "control",
+    "forgiving"
+   ],
+   "specs": {
+    "shape": {
+     "display": "Round",
+     "value": "round",
+     "verbatim": "round shape",
+     "source": "https://allforpadel.com/en/padel-rackets/7871-padel-racket-adidas-metalbone-ctrl-2027-8435739410073.html",
+     "sourceType": "retailer"
+    },
+    "core": {
+     "display": "Soft, EVA Soft Performance",
+     "value": "soft",
+     "material": "EVA Soft Performance",
+     "verbatim": "Rubber: Eva Soft Performance",
+     "source": "https://allforpadel.com/en/padel-rackets/7871-padel-racket-adidas-metalbone-ctrl-2027-8435739410073.html",
+     "sourceType": "retailer"
+    },
+    "surface": {
+     "display": "Aluminized Carbon 16K",
+     "material": "Aluminized Carbon 16K",
+     "verbatim": "Face: Carbon Aluminized 16K",
+     "source": "https://allforpadel.com/en/padel-rackets/7871-padel-racket-adidas-metalbone-ctrl-2027-8435739410073.html",
+     "sourceType": "retailer"
+    },
+    "thicknessMm": {
+     "display": "38 mm (1.5 in)",
+     "value": 38,
+     "verbatim": "Thickness: 38 Mm",
+     "source": "https://allforpadel.com/en/padel-rackets/7871-padel-racket-adidas-metalbone-ctrl-2027-8435739410073.html",
+     "sourceType": "retailer"
+    },
+    "price": {
+     "display": "€390",
+     "value": 390,
+     "currency": "EUR",
+     "checkedOn": "2026-12-06",
+     "verbatim": "390 EUR (product meta tag)",
+     "source": "https://allforpadel.com/en/padel-rackets/7871-padel-racket-adidas-metalbone-ctrl-2027-8435739410073.html",
      "sourceType": "retailer"
     }
    }
