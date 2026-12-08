@@ -2,10 +2,10 @@
  "name": "PadelTrue padel racket dataset",
  "license": "CC BY 4.0",
  "attribution": "PadelTrue, https://padeltrue.com",
- "built": "2026-12-06",
+ "built": "2026-12-08",
  "modelVersion": "1.0",
  "methodology": "https://padeltrue.com/methodology",
- "count": 423,
+ "count": 427,
  "rackets": [
   {
    "slug": "adidas-2026-world-cup-argentina",
@@ -1619,6 +1619,82 @@
    }
   },
   {
+   "slug": "adidas-arrow-hit-junior-2027",
+   "name": "Adidas Arrow Hit Junior 2027",
+   "brand": "Adidas",
+   "year": 2027,
+   "url": "https://padeltrue.com/rackets/adidas-arrow-hit-junior-2027",
+   "productUrl": "https://allforpadel.com/en/padel-rackets/7889-padel-racket-adidas-arrow-hit-junior-2027-8435739409985.html",
+   "level": "Junior",
+   "player": null,
+   "ratings": {
+    "power": 24,
+    "control": 74,
+    "handling": 70,
+    "forgiveness": 90,
+    "comfort": 82,
+    "value": 61
+   },
+   "inputsPublished": 4,
+   "inputsMissing": [
+    "balance"
+   ],
+   "profile": [
+    "control",
+    "easy to move",
+    "forgiving",
+    "arm-friendly"
+   ],
+   "specs": {
+    "shape": {
+     "display": "Round",
+     "value": "round",
+     "verbatim": "Round",
+     "source": "https://allforpadel.com/en/padel-rackets/7889-padel-racket-adidas-arrow-hit-junior-2027-8435739409985.html",
+     "sourceType": "retailer"
+    },
+    "weight": {
+     "display": "310 to 330 g (10.9 to 11.6 oz)",
+     "min": 310,
+     "max": 330,
+     "verbatim": "310-330 Gr (Light Weight)",
+     "source": "https://allforpadel.com/en/padel-rackets/7889-padel-racket-adidas-arrow-hit-junior-2027-8435739409985.html",
+     "sourceType": "retailer"
+    },
+    "core": {
+     "display": "Soft, EVA Soft Performance",
+     "value": "soft",
+     "material": "EVA Soft Performance",
+     "verbatim": "Eva Soft Performance",
+     "source": "https://allforpadel.com/en/padel-rackets/7889-padel-racket-adidas-arrow-hit-junior-2027-8435739409985.html",
+     "sourceType": "retailer"
+    },
+    "surface": {
+     "display": "fiberglass",
+     "material": "fiberglass",
+     "verbatim": "Fiberglass",
+     "source": "https://allforpadel.com/en/padel-rackets/7889-padel-racket-adidas-arrow-hit-junior-2027-8435739409985.html",
+     "sourceType": "retailer"
+    },
+    "thicknessMm": {
+     "display": "36 mm (1.4 in)",
+     "value": 36,
+     "verbatim": "36 Mm",
+     "source": "https://allforpadel.com/en/padel-rackets/7889-padel-racket-adidas-arrow-hit-junior-2027-8435739409985.html",
+     "sourceType": "retailer"
+    },
+    "price": {
+     "display": "€75",
+     "value": 75,
+     "currency": "EUR",
+     "checkedOn": "2026-12-08",
+     "verbatim": "75 EUR (product meta tag)",
+     "source": "https://allforpadel.com/en/padel-rackets/7889-padel-racket-adidas-arrow-hit-junior-2027-8435739409985.html",
+     "sourceType": "retailer"
+    }
+   }
+  },
+  {
    "slug": "adidas-arrow-hit-light-ari-sanchez-2027",
    "name": "adidas Arrow Hit Light Ari Sánchez 2027",
    "brand": "Adidas",
@@ -2887,6 +2963,81 @@
      "checkedOn": "2026-12-03",
      "verbatim": "99 EUR (product meta tag)",
      "source": "https://allforpadel.com/en/padel-rackets/7484-padel-racket-adidas-cross-it-team-light-2026-8435739405994.html",
+     "sourceType": "retailer"
+    }
+   }
+  },
+  {
+   "slug": "adidas-cross-it-team-light-2027",
+   "name": "Adidas Cross IT Team Light 2027",
+   "brand": "Adidas",
+   "year": 2027,
+   "url": "https://padeltrue.com/rackets/adidas-cross-it-team-light-2027",
+   "productUrl": "https://allforpadel.com/en/padel-rackets/7886-padel-racket-adidas-cross-it-team-light-2027-8435739409862.html",
+   "level": null,
+   "player": null,
+   "ratings": {
+    "power": 28,
+    "control": 74,
+    "handling": 60,
+    "forgiveness": 90,
+    "comfort": 79,
+    "value": 30
+   },
+   "inputsPublished": 4,
+   "inputsMissing": [
+    "balance"
+   ],
+   "profile": [
+    "control",
+    "forgiving",
+    "arm-friendly"
+   ],
+   "specs": {
+    "shape": {
+     "display": "Round",
+     "value": "round",
+     "verbatim": "Shape: Round",
+     "source": "https://allforpadel.com/en/padel-rackets/7886-padel-racket-adidas-cross-it-team-light-2027-8435739409862.html",
+     "sourceType": "retailer"
+    },
+    "weight": {
+     "display": "345 to 360 g (12.2 to 12.7 oz)",
+     "min": 345,
+     "max": 360,
+     "verbatim": "Weight: 345-360 Gr (Light Weight)",
+     "source": "https://allforpadel.com/en/padel-rackets/7886-padel-racket-adidas-cross-it-team-light-2027-8435739409862.html",
+     "sourceType": "retailer"
+    },
+    "core": {
+     "display": "Soft, Eva Soft Performance",
+     "value": "soft",
+     "material": "Eva Soft Performance",
+     "verbatim": "Rubber: Eva Soft Performance",
+     "source": "https://allforpadel.com/en/padel-rackets/7886-padel-racket-adidas-cross-it-team-light-2027-8435739409862.html",
+     "sourceType": "retailer"
+    },
+    "surface": {
+     "display": "Fiberglass",
+     "material": "Fiberglass",
+     "verbatim": "Face: Fiberglass",
+     "source": "https://allforpadel.com/en/padel-rackets/7886-padel-racket-adidas-cross-it-team-light-2027-8435739409862.html",
+     "sourceType": "retailer"
+    },
+    "thicknessMm": {
+     "display": "38 mm (1.5 in)",
+     "value": 38,
+     "verbatim": "Thickness: 38 Mm",
+     "source": "https://allforpadel.com/en/padel-rackets/7886-padel-racket-adidas-cross-it-team-light-2027-8435739409862.html",
+     "sourceType": "retailer"
+    },
+    "price": {
+     "display": "€150",
+     "value": 150,
+     "currency": "EUR",
+     "checkedOn": "2026-12-08",
+     "verbatim": "150 EUR (product meta tag)",
+     "source": "https://allforpadel.com/en/padel-rackets/7886-padel-racket-adidas-cross-it-team-light-2027-8435739409862.html",
      "sourceType": "retailer"
     }
    }
@@ -4848,6 +4999,87 @@
    }
   },
   {
+   "slug": "adidas-metalbone-hrd-plus-2027",
+   "name": "Adidas Metalbone HRD+ 2027",
+   "brand": "Adidas",
+   "year": 2027,
+   "url": "https://padeltrue.com/rackets/adidas-metalbone-hrd-plus-2027",
+   "productUrl": "https://allforpadel.com/en/padel-rackets/7863-padel-racket-adidas-metalbone-hrd-2027-ale-galan-8435739410066.html",
+   "level": "PRO",
+   "player": "Ale Galán",
+   "ratings": {
+    "power": 78,
+    "control": 10,
+    "handling": 40,
+    "forgiveness": 10,
+    "comfort": 19,
+    "value": 8
+   },
+   "inputsPublished": 5,
+   "inputsMissing": [],
+   "profile": [
+    "power",
+    "demanding"
+   ],
+   "specs": {
+    "shape": {
+     "display": "Diamond",
+     "value": "diamond",
+     "verbatim": "Diamond",
+     "source": "https://allforpadel.com/en/padel-rackets/7863-padel-racket-adidas-metalbone-hrd-2027-ale-galan-8435739410066.html",
+     "sourceType": "retailer"
+    },
+    "weight": {
+     "display": "345 to 360 g (12.2 to 12.7 oz)",
+     "min": 345,
+     "max": 360,
+     "verbatim": "345-360 +(0-11,2) Gr",
+     "source": "https://allforpadel.com/en/padel-rackets/7863-padel-racket-adidas-metalbone-hrd-2027-ale-galan-8435739410066.html",
+     "sourceType": "retailer"
+    },
+    "balance": {
+     "display": "High",
+     "value": "high",
+     "mm": null,
+     "cm": null,
+     "verbatim": "Head Heavy",
+     "source": "https://allforpadel.com/en/padel-rackets/7863-padel-racket-adidas-metalbone-hrd-2027-ale-galan-8435739410066.html",
+     "sourceType": "retailer"
+    },
+    "core": {
+     "display": "Hard, Eva High Memory",
+     "value": "hard",
+     "material": "Eva High Memory",
+     "verbatim": "Eva High Memory",
+     "source": "https://allforpadel.com/en/padel-rackets/7863-padel-racket-adidas-metalbone-hrd-2027-ale-galan-8435739410066.html",
+     "sourceType": "retailer"
+    },
+    "surface": {
+     "display": "Carbon Aluminized 16K",
+     "material": "Carbon Aluminized 16K",
+     "verbatim": "Carbon Aluminized 16K",
+     "source": "https://allforpadel.com/en/padel-rackets/7863-padel-racket-adidas-metalbone-hrd-2027-ale-galan-8435739410066.html",
+     "sourceType": "retailer"
+    },
+    "thicknessMm": {
+     "display": "38 mm (1.5 in)",
+     "value": 38,
+     "verbatim": "38 Mm",
+     "source": "https://allforpadel.com/en/padel-rackets/7863-padel-racket-adidas-metalbone-hrd-2027-ale-galan-8435739410066.html",
+     "sourceType": "retailer"
+    },
+    "price": {
+     "display": "€390",
+     "value": 390,
+     "currency": "EUR",
+     "checkedOn": "2026-12-08",
+     "verbatim": "390 EUR (product meta tag)",
+     "source": "https://allforpadel.com/en/padel-rackets/7863-padel-racket-adidas-metalbone-hrd-2027-ale-galan-8435739410066.html",
+     "sourceType": "retailer"
+    }
+   }
+  },
+  {
    "slug": "adidas-metalbone-hrd-plus-3-4-2025",
    "name": "Adidas Metalbone HRD+ 3.4 2025",
    "brand": "Adidas",
@@ -5012,6 +5244,86 @@
      "checkedOn": "2026-12-03",
      "verbatim": "297.5 EUR (product meta tag)",
      "source": "https://allforpadel.com/en/padel-rackets/7613-adidas-metalbone-pro-edt-2026-racket-ale-galan-8435739409497.html",
+     "sourceType": "retailer"
+    }
+   }
+  },
+  {
+   "slug": "adidas-metalbone-red-2027",
+   "name": "adidas Metalbone Red 2027",
+   "brand": "Adidas",
+   "year": 2027,
+   "url": "https://padeltrue.com/rackets/adidas-metalbone-red-2027",
+   "productUrl": "https://allforpadel.com/en/padel-rackets/7865-padel-racket-adidas-metalbone-red-2027-ale-galan-8435739409787.html",
+   "level": "PRO",
+   "player": "Ale Galán",
+   "ratings": {
+    "power": 78,
+    "control": 10,
+    "handling": 40,
+    "forgiveness": 38,
+    "comfort": 51,
+    "value": 9
+   },
+   "inputsPublished": 5,
+   "inputsMissing": [],
+   "profile": [
+    "power"
+   ],
+   "specs": {
+    "shape": {
+     "display": "Diamond",
+     "value": "diamond",
+     "verbatim": "Shape: Diamond",
+     "source": "https://allforpadel.com/en/padel-rackets/7865-padel-racket-adidas-metalbone-red-2027-ale-galan-8435739409787.html",
+     "sourceType": "retailer"
+    },
+    "weight": {
+     "display": "345 to 360 g (12.2 to 12.7 oz)",
+     "min": 345,
+     "max": 360,
+     "verbatim": "Weight: 345-360 +(0-11,2) Gr",
+     "source": "https://allforpadel.com/en/padel-rackets/7865-padel-racket-adidas-metalbone-red-2027-ale-galan-8435739409787.html",
+     "sourceType": "retailer"
+    },
+    "balance": {
+     "display": "High",
+     "value": "high",
+     "mm": null,
+     "cm": null,
+     "verbatim": "Balance: Head Heavy",
+     "source": "https://allforpadel.com/en/padel-rackets/7865-padel-racket-adidas-metalbone-red-2027-ale-galan-8435739409787.html",
+     "sourceType": "retailer"
+    },
+    "core": {
+     "display": "Soft, Eva Soft Performance",
+     "value": "soft",
+     "material": "Eva Soft Performance",
+     "verbatim": "Rubber: Eva Soft Performance",
+     "source": "https://allforpadel.com/en/padel-rackets/7865-padel-racket-adidas-metalbone-red-2027-ale-galan-8435739409787.html",
+     "sourceType": "retailer"
+    },
+    "surface": {
+     "display": "Carbon Aluminized 16K",
+     "material": "Carbon Aluminized 16K",
+     "verbatim": "Face: Carbon Aluminized 16K",
+     "source": "https://allforpadel.com/en/padel-rackets/7865-padel-racket-adidas-metalbone-red-2027-ale-galan-8435739409787.html",
+     "sourceType": "retailer"
+    },
+    "thicknessMm": {
+     "display": "38 mm (1.5 in)",
+     "value": 38,
+     "verbatim": "Thickness: 38 Mm",
+     "source": "https://allforpadel.com/en/padel-rackets/7865-padel-racket-adidas-metalbone-red-2027-ale-galan-8435739409787.html",
+     "sourceType": "retailer"
+    },
+    "price": {
+     "display": "€390",
+     "value": 390,
+     "currency": "EUR",
+     "checkedOn": "2026-12-08",
+     "verbatim": "390 EUR (product meta tag)",
+     "source": "https://allforpadel.com/en/padel-rackets/7865-padel-racket-adidas-metalbone-red-2027-ale-galan-8435739409787.html",
      "sourceType": "retailer"
     }
    }
