@@ -1,6 +1,6 @@
 # Specification coverage in this PadelTrue snapshot
 
-Export date: 2026-12-08. Model version: 1.0. Records: 427.
+Export date: 2026-12-09. Model version: 1.0. Records: 430.
 
 This measures the records collected by PadelTrue, not the whole market or the quality of a brand. A missing field here does not establish that a manufacturer never published it. Small and unequal brand samples are not a brand ranking.
 
@@ -8,7 +8,7 @@ Each cell shows records with the field / records for that brand. Numerical balan
 
 | Brand | Records | Weight range | Numerical balance | Face material | Five model inputs |
 |---|---:|---:|---:|---:|---:|
-| Adidas | 79 | 75/79 | 0/79 | 73/79 | 32/79 |
+| Adidas | 82 | 77/82 | 0/82 | 76/82 | 33/82 |
 | Babolat | 19 | 19/19 | 10/19 | 18/19 | 5/19 |
 | Black Crown | 1 | 0/1 | 0/1 | 1/1 | 0/1 |
 | Bullpadel | 100 | 96/100 | 62/100 | 95/100 | 23/100 |

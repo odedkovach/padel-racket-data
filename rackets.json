@@ -2,10 +2,10 @@
  "name": "PadelTrue padel racket dataset",
  "license": "CC BY 4.0",
  "attribution": "PadelTrue, https://padeltrue.com",
- "built": "2026-12-08",
+ "built": "2026-12-09",
  "modelVersion": "1.0",
  "methodology": "https://padeltrue.com/methodology",
- "count": 427,
+ "count": 430,
  "rackets": [
   {
    "slug": "adidas-2026-world-cup-argentina",
@@ -1859,6 +1859,81 @@
      "checkedOn": "2026-12-03",
      "verbatim": "315 EUR (product meta tag)",
      "source": "https://allforpadel.com/en/padel-rackets/7614-adidas-arrow-hit-pro-edt-2026-ari-sanchez-padel-racket-8435739409503.html",
+     "sourceType": "retailer"
+    }
+   }
+  },
+  {
+   "slug": "adidas-arrow-hit-team-2027",
+   "name": "Adidas Arrow Hit Team 2027",
+   "brand": "Adidas",
+   "year": 2027,
+   "url": "https://padeltrue.com/rackets/adidas-arrow-hit-team-2027",
+   "productUrl": "https://allforpadel.com/en/padel-rackets/7881-padel-racket-adidas-arrow-hit-team-2027-8435739409879.html",
+   "level": null,
+   "player": null,
+   "ratings": {
+    "power": 82,
+    "control": 10,
+    "handling": 30,
+    "forgiveness": 54,
+    "comfort": 68,
+    "value": 22
+   },
+   "inputsPublished": 4,
+   "inputsMissing": [
+    "weight"
+   ],
+   "profile": [
+    "power",
+    "arm-friendly"
+   ],
+   "specs": {
+    "shape": {
+     "display": "Diamond",
+     "value": "diamond",
+     "verbatim": "diamond shape",
+     "source": "https://allforpadel.com/en/padel-rackets/7881-padel-racket-adidas-arrow-hit-team-2027-8435739409879.html",
+     "sourceType": "retailer"
+    },
+    "balance": {
+     "display": "High",
+     "value": "high",
+     "mm": null,
+     "cm": null,
+     "verbatim": "Head Heavy",
+     "source": "https://allforpadel.com/en/padel-rackets/7881-padel-racket-adidas-arrow-hit-team-2027-8435739409879.html",
+     "sourceType": "retailer"
+    },
+    "core": {
+     "display": "Soft, Eva Soft Performance",
+     "value": "soft",
+     "material": "Eva Soft Performance",
+     "verbatim": "Eva Soft Performance",
+     "source": "https://allforpadel.com/en/padel-rackets/7881-padel-racket-adidas-arrow-hit-team-2027-8435739409879.html",
+     "sourceType": "retailer"
+    },
+    "surface": {
+     "display": "Fiberglass",
+     "material": "Fiberglass",
+     "verbatim": "Fiberglass",
+     "source": "https://allforpadel.com/en/padel-rackets/7881-padel-racket-adidas-arrow-hit-team-2027-8435739409879.html",
+     "sourceType": "retailer"
+    },
+    "thicknessMm": {
+     "display": "38 mm (1.5 in)",
+     "value": 38,
+     "verbatim": "38 Mm",
+     "source": "https://allforpadel.com/en/padel-rackets/7881-padel-racket-adidas-arrow-hit-team-2027-8435739409879.html",
+     "sourceType": "retailer"
+    },
+    "price": {
+     "display": "€180",
+     "value": 180,
+     "currency": "EUR",
+     "checkedOn": "2026-12-09",
+     "verbatim": "180 EUR (product meta tag)",
+     "source": "https://allforpadel.com/en/padel-rackets/7881-padel-racket-adidas-arrow-hit-team-2027-8435739409879.html",
      "sourceType": "retailer"
     }
    }
@@ -5682,6 +5757,82 @@
    }
   },
   {
+   "slug": "adidas-metalbone-superlight-2027",
+   "name": "adidas Metalbone Superlight 2027",
+   "brand": "Adidas",
+   "year": 2027,
+   "url": "https://padeltrue.com/rackets/adidas-metalbone-superlight-2027",
+   "productUrl": "https://allforpadel.com/en/padel-rackets/7887-padel-racket-adidas-metalbone-superlight-2027-8435739409961.html",
+   "level": "Advanced",
+   "player": null,
+   "ratings": {
+    "power": 46,
+    "control": 50,
+    "handling": 60,
+    "forgiveness": 72,
+    "comfort": 79,
+    "value": 27
+   },
+   "inputsPublished": 3,
+   "inputsMissing": [
+    "shape",
+    "balance"
+   ],
+   "profile": [
+    "all-round",
+    "forgiving",
+    "arm-friendly"
+   ],
+   "specs": {
+    "weight": {
+     "display": "345 to 360 g (12.2 to 12.7 oz)",
+     "min": 345,
+     "max": 360,
+     "verbatim": "345-360 Gr (Light Weight)",
+     "source": "https://allforpadel.com/en/padel-rackets/7887-padel-racket-adidas-metalbone-superlight-2027-8435739409961.html",
+     "sourceType": "retailer"
+    },
+    "core": {
+     "display": "Soft, EVA Soft Performance",
+     "value": "soft",
+     "material": "EVA Soft Performance",
+     "verbatim": "Eva Soft Performance",
+     "source": "https://allforpadel.com/en/padel-rackets/7887-padel-racket-adidas-metalbone-superlight-2027-8435739409961.html",
+     "sourceType": "retailer"
+    },
+    "surface": {
+     "display": "fiberglass",
+     "material": "fiberglass",
+     "verbatim": "Fiberglass",
+     "source": "https://allforpadel.com/en/padel-rackets/7887-padel-racket-adidas-metalbone-superlight-2027-8435739409961.html",
+     "sourceType": "retailer"
+    },
+    "frame": {
+     "display": "carbon",
+     "material": "carbon",
+     "verbatim": "The carbon tubular structure",
+     "source": "https://allforpadel.com/en/padel-rackets/7887-padel-racket-adidas-metalbone-superlight-2027-8435739409961.html",
+     "sourceType": "retailer"
+    },
+    "thicknessMm": {
+     "display": "38 mm (1.5 in)",
+     "value": 38,
+     "verbatim": "38 Mm",
+     "source": "https://allforpadel.com/en/padel-rackets/7887-padel-racket-adidas-metalbone-superlight-2027-8435739409961.html",
+     "sourceType": "retailer"
+    },
+    "price": {
+     "display": "€150",
+     "value": 150,
+     "currency": "EUR",
+     "checkedOn": "2026-12-09",
+     "verbatim": "150 EUR (product meta tag)",
+     "source": "https://allforpadel.com/en/padel-rackets/7887-padel-racket-adidas-metalbone-superlight-2027-8435739409961.html",
+     "sourceType": "retailer"
+    }
+   }
+  },
+  {
    "slug": "adidas-metalbone-team-2026",
    "name": "Adidas Metalbone Team 2026",
    "brand": "Adidas",
@@ -5757,6 +5908,94 @@
      "checkedOn": "2026-12-03",
      "verbatim": "110 EUR (product meta tag)",
      "source": "https://allforpadel.com/en/padel-rackets/7530-padel-racket-adidas-metalbone-team-2026-8435739405857.html",
+     "sourceType": "retailer"
+    }
+   }
+  },
+  {
+   "slug": "adidas-metalbone-team-2027",
+   "name": "adidas Metalbone Team 2027",
+   "brand": "Adidas",
+   "year": 2027,
+   "url": "https://padeltrue.com/rackets/adidas-metalbone-team-2027",
+   "productUrl": "https://allforpadel.com/en/padel-rackets/7879-padel-racket-adidas-metalbone-team-2027-8435739409817.html",
+   "level": null,
+   "player": null,
+   "ratings": {
+    "power": 83,
+    "control": 10,
+    "handling": 28,
+    "forgiveness": 54,
+    "comfort": 67,
+    "value": 20
+   },
+   "inputsPublished": 5,
+   "inputsMissing": [],
+   "profile": [
+    "power",
+    "arm-friendly"
+   ],
+   "specs": {
+    "shape": {
+     "display": "Diamond",
+     "value": "diamond",
+     "verbatim": "Shape: Diamond",
+     "source": "https://allforpadel.com/en/padel-rackets/7879-padel-racket-adidas-metalbone-team-2027-8435739409817.html",
+     "sourceType": "retailer"
+    },
+    "weight": {
+     "display": "360 to 375 g (12.7 to 13.2 oz)",
+     "min": 360,
+     "max": 375,
+     "verbatim": "Weight: 360-375 Gr",
+     "source": "https://allforpadel.com/en/padel-rackets/7879-padel-racket-adidas-metalbone-team-2027-8435739409817.html",
+     "sourceType": "retailer"
+    },
+    "balance": {
+     "display": "High",
+     "value": "high",
+     "mm": null,
+     "cm": null,
+     "verbatim": "Balance: Head Heavy",
+     "source": "https://allforpadel.com/en/padel-rackets/7879-padel-racket-adidas-metalbone-team-2027-8435739409817.html",
+     "sourceType": "retailer"
+    },
+    "core": {
+     "display": "Soft, EVA Soft Performance",
+     "value": "soft",
+     "material": "EVA Soft Performance",
+     "verbatim": "Rubber: Eva Soft Performance",
+     "source": "https://allforpadel.com/en/padel-rackets/7879-padel-racket-adidas-metalbone-team-2027-8435739409817.html",
+     "sourceType": "retailer"
+    },
+    "surface": {
+     "display": "fiberglass",
+     "material": "fiberglass",
+     "verbatim": "Face: Fiberglass",
+     "source": "https://allforpadel.com/en/padel-rackets/7879-padel-racket-adidas-metalbone-team-2027-8435739409817.html",
+     "sourceType": "retailer"
+    },
+    "frame": {
+     "display": "carbon",
+     "material": "carbon",
+     "verbatim": "The carbon tubular structure",
+     "source": "https://allforpadel.com/en/padel-rackets/7879-padel-racket-adidas-metalbone-team-2027-8435739409817.html",
+     "sourceType": "retailer"
+    },
+    "thicknessMm": {
+     "display": "38 mm (1.5 in)",
+     "value": 38,
+     "verbatim": "Thickness: 38 Mm",
+     "source": "https://allforpadel.com/en/padel-rackets/7879-padel-racket-adidas-metalbone-team-2027-8435739409817.html",
+     "sourceType": "retailer"
+    },
+    "price": {
+     "display": "€200",
+     "value": 200,
+     "currency": "EUR",
+     "checkedOn": "2026-12-09",
+     "verbatim": "200 EUR (product meta tag)",
+     "source": "https://allforpadel.com/en/padel-rackets/7879-padel-racket-adidas-metalbone-team-2027-8435739409817.html",
      "sourceType": "retailer"
     }
    }
