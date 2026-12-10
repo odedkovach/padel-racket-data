@@ -2,10 +2,10 @@
  "name": "PadelTrue padel racket dataset",
  "license": "CC BY 4.0",
  "attribution": "PadelTrue, https://padeltrue.com",
- "built": "2026-12-09",
+ "built": "2026-12-10",
  "modelVersion": "1.0",
  "methodology": "https://padeltrue.com/methodology",
- "count": 430,
+ "count": 434,
  "rackets": [
   {
    "slug": "adidas-2026-world-cup-argentina",
@@ -25160,6 +25160,81 @@
    }
   },
   {
+   "slug": "oxdog-hyper-pro-2-0-2027",
+   "name": "Oxdog Hyper Pro 2.0 2027",
+   "brand": "Oxdog",
+   "year": 2027,
+   "url": "https://padeltrue.com/rackets/oxdog-hyper-pro-2-0-2027",
+   "productUrl": "https://www.oxdogpadel.com/products/hyper-pro-27",
+   "level": null,
+   "player": null,
+   "ratings": {
+    "power": 64,
+    "control": 34,
+    "handling": 30,
+    "forgiveness": 43,
+    "comfort": 34,
+    "value": 9
+   },
+   "inputsPublished": 4,
+   "inputsMissing": [
+    "face"
+   ],
+   "profile": [
+    "all-round"
+   ],
+   "specs": {
+    "shape": {
+     "display": "Teardrop",
+     "value": "teardrop",
+     "verbatim": "Shape: Teardrop",
+     "source": "https://www.oxdogpadel.com/products/hyper-pro-27",
+     "sourceType": "manufacturer"
+    },
+    "weight": {
+     "display": "365 g (12.9 oz)",
+     "min": 365,
+     "max": 365,
+     "verbatim": "Weight: 365g",
+     "source": "https://www.oxdogpadel.com/products/hyper-pro-27",
+     "sourceType": "manufacturer"
+    },
+    "balance": {
+     "display": "High",
+     "value": "high",
+     "mm": null,
+     "cm": null,
+     "verbatim": "Balance: Top",
+     "source": "https://www.oxdogpadel.com/products/hyper-pro-27",
+     "sourceType": "manufacturer"
+    },
+    "core": {
+     "display": "Medium-hard",
+     "value": "medium-hard",
+     "material": null,
+     "verbatim": "Foam: Medium+",
+     "source": "https://www.oxdogpadel.com/products/hyper-pro-27",
+     "sourceType": "manufacturer"
+    },
+    "roughSurface": {
+     "display": "Yes",
+     "value": true,
+     "verbatim": "Featuring a sandy surface",
+     "source": "https://www.oxdogpadel.com/products/hyper-pro-27",
+     "sourceType": "manufacturer"
+    },
+    "price": {
+     "display": "€309",
+     "value": 309,
+     "currency": "EUR",
+     "checkedOn": "2026-12-10",
+     "verbatim": "309 EUR (schema.org offer)",
+     "source": "https://www.oxdogpadel.com/products/hyper-pro-27",
+     "sourceType": "manufacturer"
+    }
+   }
+  },
+  {
    "slug": "oxdog-hyper-pro-plus-2-0-2026",
    "name": "Oxdog Hyper Pro+ 2.0 2026",
    "brand": "Oxdog",
@@ -25296,6 +25371,67 @@
      "checkedOn": "2026-10-13",
      "verbatim": "249 EUR (schema.org offer)",
      "source": "https://www.oxdogpadel.com/products/hyper-tour-x-2-0-2026",
+     "sourceType": "manufacturer"
+    }
+   }
+  },
+  {
+   "slug": "oxdog-hyper-tour-x-2-0-2027",
+   "name": "Oxdog Hyper Tour X 2.0 2027",
+   "brand": "Oxdog",
+   "year": 2027,
+   "url": "https://padeltrue.com/rackets/oxdog-hyper-tour-x-2-0-2027",
+   "productUrl": "https://www.oxdogpadel.com/products/hypertour-x-2-0-2027",
+   "level": "Casual - Intermediate - Advanced",
+   "player": null,
+   "ratings": {
+    "power": 50,
+    "control": 50,
+    "handling": 50,
+    "forgiveness": 50,
+    "comfort": 50,
+    "value": 11
+   },
+   "inputsPublished": 3,
+   "inputsMissing": [
+    "face",
+    "weight"
+   ],
+   "profile": [
+    "all-round"
+   ],
+   "specs": {
+    "shape": {
+     "display": "Teardrop",
+     "value": "teardrop",
+     "verbatim": "Shape: Teardrop",
+     "source": "https://www.oxdogpadel.com/products/hypertour-x-2-0-2027",
+     "sourceType": "manufacturer"
+    },
+    "balance": {
+     "display": "Medium",
+     "value": "medium",
+     "mm": null,
+     "cm": null,
+     "verbatim": "Balance: Mid",
+     "source": "https://www.oxdogpadel.com/products/hypertour-x-2-0-2027",
+     "sourceType": "manufacturer"
+    },
+    "core": {
+     "display": "Medium",
+     "value": "medium",
+     "material": null,
+     "verbatim": "Foam: Medium",
+     "source": "https://www.oxdogpadel.com/products/hypertour-x-2-0-2027",
+     "sourceType": "manufacturer"
+    },
+    "price": {
+     "display": "€249",
+     "value": 249,
+     "currency": "EUR",
+     "checkedOn": "2026-12-10",
+     "verbatim": "249 EUR (schema.org offer)",
+     "source": "https://www.oxdogpadel.com/products/hypertour-x-2-0-2027",
      "sourceType": "manufacturer"
     }
    }
@@ -25527,6 +25663,156 @@
      "checkedOn": "2026-10-28",
      "verbatim": "299 EUR (schema.org offer)",
      "source": "https://www.oxdogpadel.com/products/pure-pro-2026",
+     "sourceType": "manufacturer"
+    }
+   }
+  },
+  {
+   "slug": "oxdog-pure-pro-plus-2027",
+   "name": "Oxdog PURE PRO+ 2027",
+   "brand": "Oxdog",
+   "year": 2027,
+   "url": "https://padeltrue.com/rackets/oxdog-pure-pro-plus-2027",
+   "productUrl": "https://www.oxdogpadel.com/products/pure-pro-2027",
+   "level": "Intermediate - Advanced",
+   "player": null,
+   "ratings": {
+    "power": 60,
+    "control": 41,
+    "handling": 26,
+    "forgiveness": 41,
+    "comfort": 25,
+    "value": 9
+   },
+   "inputsPublished": 4,
+   "inputsMissing": [
+    "face"
+   ],
+   "profile": [
+    "all-round"
+   ],
+   "specs": {
+    "shape": {
+     "display": "Hybrid",
+     "value": "hybrid",
+     "verbatim": "Shape: Hybrid",
+     "source": "https://www.oxdogpadel.com/products/pure-pro-2027",
+     "sourceType": "manufacturer"
+    },
+    "weight": {
+     "display": "370 g (13.1 oz)",
+     "min": 370,
+     "max": 370,
+     "verbatim": "Weight: 370g",
+     "source": "https://www.oxdogpadel.com/products/pure-pro-2027",
+     "sourceType": "manufacturer"
+    },
+    "balance": {
+     "display": "High",
+     "value": "high",
+     "mm": null,
+     "cm": null,
+     "verbatim": "Balance: Top",
+     "source": "https://www.oxdogpadel.com/products/pure-pro-2027",
+     "sourceType": "manufacturer"
+    },
+    "core": {
+     "display": "Hard",
+     "value": "hard",
+     "material": null,
+     "verbatim": "Foam: Hard",
+     "source": "https://www.oxdogpadel.com/products/pure-pro-2027",
+     "sourceType": "manufacturer"
+    },
+    "roughSurface": {
+     "display": "Yes",
+     "value": true,
+     "verbatim": "Featuring a sandy surface",
+     "source": "https://www.oxdogpadel.com/products/pure-pro-2027",
+     "sourceType": "manufacturer"
+    },
+    "price": {
+     "display": "€299",
+     "value": 299,
+     "currency": "EUR",
+     "checkedOn": "2026-12-10",
+     "verbatim": "299 EUR (schema.org offer)",
+     "source": "https://www.oxdogpadel.com/products/pure-pro-2027",
+     "sourceType": "manufacturer"
+    }
+   }
+  },
+  {
+   "slug": "oxdog-pure-tour-x-2027",
+   "name": "Oxdog Pure Tour X 2027",
+   "brand": "Oxdog",
+   "year": 2027,
+   "url": "https://padeltrue.com/rackets/oxdog-pure-tour-x-2027",
+   "productUrl": "https://www.oxdogpadel.com/products/pure-tour-x-2027",
+   "level": null,
+   "player": null,
+   "ratings": {
+    "power": 45,
+    "control": 57,
+    "handling": 50,
+    "forgiveness": 55,
+    "comfort": 50,
+    "value": 12
+   },
+   "inputsPublished": 4,
+   "inputsMissing": [
+    "face"
+   ],
+   "profile": [
+    "all-round"
+   ],
+   "specs": {
+    "shape": {
+     "display": "Hybrid",
+     "value": "hybrid",
+     "verbatim": "Shape: Hybrid",
+     "source": "https://www.oxdogpadel.com/products/pure-tour-x-2027",
+     "sourceType": "manufacturer"
+    },
+    "weight": {
+     "display": "365 g (12.9 oz)",
+     "min": 365,
+     "max": 365,
+     "verbatim": "Weight: 365g",
+     "source": "https://www.oxdogpadel.com/products/pure-tour-x-2027",
+     "sourceType": "manufacturer"
+    },
+    "balance": {
+     "display": "Medium",
+     "value": "medium",
+     "mm": null,
+     "cm": null,
+     "verbatim": "Balance: Mid",
+     "source": "https://www.oxdogpadel.com/products/pure-tour-x-2027",
+     "sourceType": "manufacturer"
+    },
+    "core": {
+     "display": "Medium",
+     "value": "medium",
+     "material": null,
+     "verbatim": "medium feel",
+     "source": "https://www.oxdogpadel.com/products/pure-tour-x-2027",
+     "sourceType": "manufacturer"
+    },
+    "roughSurface": {
+     "display": "Yes",
+     "value": true,
+     "verbatim": "textured surface",
+     "source": "https://www.oxdogpadel.com/products/pure-tour-x-2027",
+     "sourceType": "manufacturer"
+    },
+    "price": {
+     "display": "€249",
+     "value": 249,
+     "currency": "EUR",
+     "checkedOn": "2026-12-10",
+     "verbatim": "249 EUR (schema.org offer)",
+     "source": "https://www.oxdogpadel.com/products/pure-tour-x-2027",
      "sourceType": "manufacturer"
     }
    }

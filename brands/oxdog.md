@@ -1,9 +1,13 @@
 # Oxdog padel rackets: published specifications
 
-14 rackets. The last column links to the recorded product page. Sources can differ by specification; each field's source URL and recorded wording are in rackets.json. The three ratings are calculated from those figures with the [printed formula](https://padeltrue.com/methodology). They are not court tests.
+18 rackets. The last column links to the recorded product page. Sources can differ by specification; each field's source URL and recorded wording are in rackets.json. The three ratings are calculated from those figures with the [printed formula](https://padeltrue.com/methodology). They are not court tests.
 
 | Racket | Year | Shape | Weight | Balance | Core | Price | Power | Control | Comfort | Product page |
 |---|---|---|---|---|---|---|---|---|---|---|
+| [Oxdog Hyper Pro 2.0 2027](https://padeltrue.com/rackets/oxdog-hyper-pro-2-0-2027) | 2027 | Teardrop | 365 g (12.9 oz) | High | Medium-hard | €309 | 64 | 34 | 34 | [product page](https://www.oxdogpadel.com/products/hyper-pro-27) |
+| [Oxdog Hyper Tour X 2.0 2027](https://padeltrue.com/rackets/oxdog-hyper-tour-x-2-0-2027) | 2027 | Teardrop |  | Medium | Medium | €249 | 50 | 50 | 50 | [product page](https://www.oxdogpadel.com/products/hypertour-x-2-0-2027) |
+| [Oxdog PURE PRO+ 2027](https://padeltrue.com/rackets/oxdog-pure-pro-plus-2027) | 2027 | Hybrid | 370 g (13.1 oz) | High | Hard | €299 | 60 | 41 | 25 | [product page](https://www.oxdogpadel.com/products/pure-pro-2027) |
+| [Oxdog Pure Tour X 2027](https://padeltrue.com/rackets/oxdog-pure-tour-x-2027) | 2027 | Hybrid | 365 g (12.9 oz) | Medium | Medium | €249 | 45 | 57 | 50 | [product page](https://www.oxdogpadel.com/products/pure-tour-x-2027) |
 | [Oxdog Ultimate Pro Light 2027](https://padeltrue.com/rackets/oxdog-ultimate-pro-light-2027) | 2027 | Diamond | 350 g (12.3 oz) | High |  | €319 | 77 | 10 | 46 | [product page](https://www.oxdogpadel.com/products/ultimate-pro-light-2027) |
 | [Oxdog Hyper Pro 2.0 2026](https://padeltrue.com/rackets/oxdog-hyper-pro-2-0-2026) | 2026 | Teardrop | 365 g (12.9 oz) | High |  | €309 | 64 | 34 | 32 | [product page](https://www.oxdog.net/en/articles/2.13.871/hyper-pro-20) |
 | [Oxdog Hyper Pro+ 2.0 2026](https://padeltrue.com/rackets/oxdog-hyper-pro-plus-2-0-2026) | 2026 | Teardrop | 370 g (13.1 oz) | High | Hard | €319 | 66 | 34 | 15 | [product page](https://www.oxdog.net/en/articles/2.13.870/hyper-pro-20) |
