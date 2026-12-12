@@ -1,6 +1,6 @@
 # Specification coverage in this PadelTrue snapshot
 
-Export date: 2026-12-12. Model version: 1.0. Records: 442.
+Export date: 2026-12-12. Model version: 1.0. Records: 439.
 
 This measures the records collected by PadelTrue, not the whole market or the quality of a brand. A missing field here does not establish that a manufacturer never published it. Small and unequal brand samples are not a brand ranking.
 
@@ -20,7 +20,7 @@ Each cell shows records with the field / records for that brand. Numerical balan
 | Kuikma | 3 | 3/3 | 1/3 | 3/3 | 2/3 |
 | Mantis | 5 | 5/5 | 5/5 | 5/5 | 0/5 |
 | Nox | 50 | 47/50 | 0/50 | 50/50 | 11/50 |
-| Oxdog | 25 | 24/25 | 0/25 | 9/25 | 5/25 |
+| Oxdog | 22 | 21/22 | 0/22 | 8/22 | 4/22 |
 | Padelsmith | 1 | 1/1 | 0/1 | 1/1 | 1/1 |
 | Royal Padel | 14 | 10/14 | 0/14 | 12/14 | 3/14 |
 | Shooter | 1 | 1/1 | 0/1 | 1/1 | 0/1 |
