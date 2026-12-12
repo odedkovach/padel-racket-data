@@ -1,6 +1,6 @@
 # Specification coverage in this PadelTrue snapshot
 
-Export date: 2026-12-11. Model version: 1.0. Records: 438.
+Export date: 2026-12-12. Model version: 1.0. Records: 442.
 
 This measures the records collected by PadelTrue, not the whole market or the quality of a brand. A missing field here does not establish that a manufacturer never published it. Small and unequal brand samples are not a brand ranking.
 
@@ -8,7 +8,7 @@ Each cell shows records with the field / records for that brand. Numerical balan
 
 | Brand | Records | Weight range | Numerical balance | Face material | Five model inputs |
 |---|---:|---:|---:|---:|---:|
-| Adidas | 82 | 77/82 | 0/82 | 76/82 | 33/82 |
+| Adidas | 83 | 78/83 | 0/83 | 77/83 | 33/83 |
 | Babolat | 19 | 19/19 | 10/19 | 18/19 | 5/19 |
 | Black Crown | 1 | 0/1 | 0/1 | 1/1 | 0/1 |
 | Bullpadel | 100 | 96/100 | 62/100 | 95/100 | 23/100 |
@@ -20,7 +20,7 @@ Each cell shows records with the field / records for that brand. Numerical balan
 | Kuikma | 3 | 3/3 | 1/3 | 3/3 | 2/3 |
 | Mantis | 5 | 5/5 | 5/5 | 5/5 | 0/5 |
 | Nox | 50 | 47/50 | 0/50 | 50/50 | 11/50 |
-| Oxdog | 22 | 21/22 | 0/22 | 8/22 | 4/22 |
+| Oxdog | 25 | 24/25 | 0/25 | 9/25 | 5/25 |
 | Padelsmith | 1 | 1/1 | 0/1 | 1/1 | 1/1 |
 | Royal Padel | 14 | 10/14 | 0/14 | 12/14 | 3/14 |
 | Shooter | 1 | 1/1 | 0/1 | 1/1 | 0/1 |

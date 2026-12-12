@@ -1,6 +1,6 @@
 # Adidas padel rackets: published specifications
 
-82 rackets. The last column links to the recorded product page. Sources can differ by specification; each field's source URL and recorded wording are in rackets.json. The three ratings are calculated from those figures with the [printed formula](https://padeltrue.com/methodology). They are not court tests.
+83 rackets. The last column links to the recorded product page. Sources can differ by specification; each field's source URL and recorded wording are in rackets.json. The three ratings are calculated from those figures with the [printed formula](https://padeltrue.com/methodology). They are not court tests.
 
 | Racket | Year | Shape | Weight | Balance | Core | Price | Power | Control | Comfort | Product page |
 |---|---|---|---|---|---|---|---|---|---|---|
@@ -12,6 +12,7 @@
 | [Adidas Arrow Hit Junior 2027](https://padeltrue.com/rackets/adidas-arrow-hit-junior-2027) | 2027 | Round | 310 to 330 g (10.9 to 11.6 oz) |  | Soft, EVA Soft Performance | €75 | 24 | 74 | 82 | [product page](https://allforpadel.com/en/padel-rackets/7889-padel-racket-adidas-arrow-hit-junior-2027-8435739409985.html) |
 | [adidas Arrow Hit Light Ari Sánchez 2027](https://padeltrue.com/rackets/adidas-arrow-hit-light-ari-sanchez-2027) | 2027 | Diamond | 345 to 360 g (12.2 to 12.7 oz) | High | Soft, EVA Soft Performance | €300 | 78 | 10 | 51 | [product page](https://allforpadel.com/en/padel-rackets/7867-adidas-arrow-hit-light-ari-sanchez-padel-racket-2027-8435739409916.html) |
 | [Adidas Arrow Hit Team 2027](https://padeltrue.com/rackets/adidas-arrow-hit-team-2027) | 2027 | Diamond |  | High | Soft, Eva Soft Performance | €180 | 82 | 10 | 68 | [product page](https://allforpadel.com/en/padel-rackets/7881-padel-racket-adidas-arrow-hit-team-2027-8435739409879.html) |
+| [Adidas Arrow Hit Team Ctrl Light 2027](https://padeltrue.com/rackets/adidas-arrow-hit-team-ctrl-light-2027) | 2027 | Round | 345 to 360 g (12.2 to 12.7 oz) |  | Soft, EVA Soft Performance | €180 | 28 | 74 | 79 | [product page](https://allforpadel.com/en/padel-rackets/7882-padel-racket-adidas-arrow-hit-team-ctrl-light-2027-8435739409886.html) |
 | [adidas Cross IT Carbon 2027](https://padeltrue.com/rackets/adidas-cross-it-carbon-2027) | 2027 | Diamond | 360 to 375 g (12.7 to 13.2 oz) | High | Soft, Eva Soft Performance | €280 | 83 | 10 | 47 | [product page](https://allforpadel.com/en/padel-rackets/7880-padel-racket-adidas-cross-it-carbon-2027-maxi-arce-8435739409831.html) |
 | [adidas Cross IT Carbon Ctrl 2027](https://padeltrue.com/rackets/adidas-cross-it-carbon-ctrl-2027) | 2027 | Round | 360 to 375 g (12.7 to 13.2 oz) | Medium | Soft, EVA Soft Performance | €280 | 33 | 74 | 55 | [product page](https://allforpadel.com/en/padel-rackets/7884-padel-racket-adidas-cross-it-carbon-ctrl-2027-8435739409848.html) |
 | [adidas Cross IT Ctrl 2027](https://padeltrue.com/rackets/adidas-cross-it-ctrl-2027) | 2027 | Round | 360 to 375 g (12.7 to 13.2 oz) |  | Hard, EVA High Memory | €350 | 33 | 74 | 23 | [product page](https://allforpadel.com/en/padel-rackets/7874-padel-racket-adidas-cross-it-ctrl-2027-8435739409800.html) |
